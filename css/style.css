@@ -156,7 +156,7 @@
       display: inline-block;
       background: #fde8f0;
       color: #c2547a;
-      font-size: 0.78rem;
+      font-size: 1.20rem;
       font-weight: 600;
       padding: 0.35rem 0.9rem;
       border-radius: 50px;
@@ -166,14 +166,14 @@
 
     .hero-title {
       font-family: Georgia, serif;
-      font-size: 3.2rem;
+      font-size: 2.3rem;
       line-height: 1.15;
       color: #111111;
       margin-bottom: 0.6rem;
     }
 
     .hero-sub {
-      font-size: 1rem;
+      font-size: 1.2rem;
       color: #888888;
       margin-bottom: 2.5rem;
       font-weight: 400;
