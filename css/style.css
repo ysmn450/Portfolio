@@ -28,6 +28,7 @@
       display: flex;
       flex-direction: column;
       padding: 2.5rem 1.5rem;
+      overflow-y: auto;
       z-index: 100;
     }
 
@@ -261,6 +262,12 @@
       line-height: 1.8;
       color: #2a2a2a;
       margin-bottom: 1rem;
+    }
+
+    .bts-intro strong,
+    .profile-card strong {
+      color: #c2547a;
+      font-weight: 700;
     }
 
     .profile-card p:last-child {
@@ -508,7 +515,7 @@
     /* ─── CONTACT ─── */
     .contact-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1fr;
       gap: 2rem;
     }
 
@@ -622,4 +629,184 @@
       .form-row {
         grid-template-columns: 1fr;
       }
+    }
+
+    /* ─── PARCOURS (timeline) ─── */
+    .timeline {
+      border-left: 2px solid #f0a8c4;
+      padding-left: 1.5rem;
+      margin-left: 0.5rem;
+    }
+
+    .timeline-item {
+      position: relative;
+      background: #ffffff;
+      border: 1.5px solid #f0e0e8;
+      border-radius: 16px;
+      padding: 1.2rem 1.5rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -2.1rem;
+      top: 1.5rem;
+      width: 12px;
+      height: 12px;
+      background: #c2547a;
+      border-radius: 50%;
+    }
+
+    .timeline-item h3,
+    .stage-card h3 {
+      font-family: Georgia, serif;
+      font-size: 1.05rem;
+      color: #111111;
+      margin-bottom: 0.3rem;
+    }
+
+    .timeline-item p,
+    .stage-card p {
+      font-size: 0.85rem;
+      line-height: 1.7;
+      color: #888888;
+    }
+
+    .timeline-date {
+      display: inline-block;
+      background: #fde8f0;
+      color: #c2547a;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.25rem 0.7rem;
+      border-radius: 50px;
+      margin-bottom: 0.6rem;
+    }
+
+    .timeline-place {
+      color: #2a2a2a !important;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+    }
+
+    /* ─── COMPETENCES ─── */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem;
+    }
+
+    .skill-card {
+      background: #ffffff;
+      border: 1.5px solid #f0e0e8;
+      border-radius: 16px;
+      padding: 1.3rem 1.5rem;
+    }
+
+    .skill-card h3 {
+      font-family: Georgia, serif;
+      font-size: 1.05rem;
+      color: #111111;
+      margin-bottom: 0.8rem;
+    }
+
+    /* ─── STAGES / CERTIFICATIONS ─── */
+    .stage-card {
+      background: #ffffff;
+      border: 1.5px solid #f0e0e8;
+      border-radius: 16px;
+      padding: 1.5rem;
+    }
+
+    .stage-main {
+      border-color: #f0a8c4;
+    }
+
+    .stages-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.25rem 0.7rem;
+      border-radius: 50px;
+      margin-bottom: 0.6rem;
+      margin-left: 0.4rem;
+    }
+
+    .stage-card > .badge:first-child {
+      margin-left: 0;
+    }
+
+    .badge-ok {
+      background: #e3f5e8;
+      color: #2e7d4f;
+    }
+
+    .badge-encours {
+      background: #fff1d6;
+      color: #b36b00;
+    }
+
+    .stage-card .btn-outline {
+      margin-top: 1rem;
+    }
+
+    .stage-list {
+      margin: 0.8rem 0 1rem 1.2rem;
+      font-size: 0.85rem;
+      line-height: 1.8;
+      color: #888888;
+    }
+
+    /* ─── RESPONSIVE (nouvelles sections) ─── */
+    @media (max-width: 768px) {
+      .skills-grid,
+      .stages-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+
+    /* ─── ONGLETS PROJETS (perso / pro) ─── */
+    .projet-tabs {
+      display: flex;
+      gap: 0.6rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .projet-btn {
+      padding: 0.55rem 1.2rem;
+      border-radius: 50px;
+      border: 1.5px solid #f0e0e8;
+      background: #ffffff;
+      color: #888888;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .projet-btn:hover {
+      border-color: #f0a8c4;
+      color: #c2547a;
+    }
+
+    .projet-btn.active {
+      background: #c2547a;
+      border-color: #c2547a;
+      color: #ffffff;
+    }
+
+    .categorie {
+      display: none;
+    }
+
+    .categorie.open {
+      display: block;
     }
